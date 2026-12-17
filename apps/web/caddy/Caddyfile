@@ -1,6 +1,7 @@
 {
 	servers {
 		trusted_proxies static private_ranges
+		trusted_proxies_strict
 	}
 
 	order rate_limit before file_server
